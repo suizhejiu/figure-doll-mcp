@@ -1,0 +1,26 @@
+{
+  "name": "standing",
+  "keywords": ["站立", "站", "立正", "站姿", "standing"],
+  "pose": {
+    "schema_version": 1,
+    "joints": {
+      "pelvis": {"euler_deg": [0, 0, 0]},
+      "spine1": {"euler_deg": [0, 0, 0]},
+      "spine2": {"euler_deg": [0, 0, 0]},
+      "neck": {"euler_deg": [0, 0, 0]},
+      "head": {"euler_deg": [0, 0, 0]},
+      "legR_hip": {"euler_deg": [0, 0, 0]},
+      "legR_knee": {"euler_deg": [0, 0, 0]},
+      "legR_ankle": {"euler_deg": [0, 0, 0]},
+      "legL_hip": {"euler_deg": [0, 0, 0]},
+      "legL_knee": {"euler_deg": [0, 0, 0]},
+      "legL_ankle": {"euler_deg": [0, 0, 0]},
+      "chest": {"euler_deg": [0, 0, 0]},
+      "armR_shoulder": {"euler_deg": [0, 0, 0]},
+      "armR_elbow": {"euler_deg": [0, 0, 0]},
+      "armL_shoulder": {"euler_deg": [0, 0, 0]},
+      "armL_elbow": {"euler_deg": [0, 0, 0]}
+    },
+    "root": {"translation": [0, 0, 0], "quaternion": [1, 0, 0, 0]}
+  }
+}

@@ -1,0 +1,6 @@
+mcp>=1.0
+mediapipe==0.10.14
+opencv-python
+numpy
+pyyaml
+pillow

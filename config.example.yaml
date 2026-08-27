@@ -1,0 +1,30 @@
+# 复制为 config.yaml 后修改
+driver:
+  host: 127.0.0.1
+  port: 7860
+  timeout_seconds: 30
+
+mcp:
+  sse_host: 127.0.0.1
+  sse_port: 7861
+
+pose:
+  model_complexity: 1
+  confidence_threshold: 0.5
+  smoothing_alpha: 0.4
+  mirror_left_right: false
+  natural: 0.0
+  joint_map: {}
+
+pose_library:
+  path: pose-library
+
+camera_presets:
+  front: {yaw: 0, pitch: 0, distance: 5}
+  back:  {yaw: 180, pitch: 0, distance: 5}
+  left:  {yaw: -90, pitch: 0, distance: 5}
+  right: {yaw: 90, pitch: 0, distance: 5}
+  top:   {yaw: 0, pitch: 90, distance: 5}
+
+export:
+  default_resolution: [1024, 768]
